@@ -1,0 +1,68 @@
+16-09-2025
+npx create-expo-app AppTelefoniaSms --template
+
+cd AppTelefoniaSms
+
+//isso no cmd
+cod . 
+
+
+//vai abrir  o visual code
+npx expo install expo-linking expo-sms
+
+npm install @react-navigation/native @react-navigation/native-stack react-native-safe-area-context react-native-screens
+
+npx expo start
+
+
+
+
+
+
+
+
+
+
+npx expo install expo-sms expo linking react-navigation reac-native-screens
+
+react-native-safe-area-context @react-navigation/native
+
+@react-navigation/native-stack 
+
+
+
+
+
+
+06-09-2025
+
+npx expo start --tunnel
+
+npx create-expo-app GooDay --template
+
+npm install expo
+
+npm install
+
+npx expo start
+
+
+
+05-09-2025
+
+--tunell no comando
+
+npx expo --tunnel 
+
+usado quando o celular não esta na mesma rede que o not
+
+
+tipe script--tsx
+
+variável declarada se mantem --
+
+o index que esta prevalecendo é o tabs/index.tsx
+
+seria necessário converter ele pra fazer a conversão do 
+arquivo..
+

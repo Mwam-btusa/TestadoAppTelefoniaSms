@@ -1,21 +1,45 @@
-import { StatusBar } from 'expo-status-bar';
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Button } from 'react-native';
+import { createStackNavigator } from '@react-navigation/stack';
+import { NavigationContainer } from '@react-navigation/native';
+
+// Importe os componentes de tela que você criou.
+import SmsScreen from './SmsScreen';
+import PhoneScreen from './PhoneScreen';
+
+const Stack = createStackNavigator();
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <NavigationContainer>
+      <Stack.Navigator>
+        <Stack.Screen
+          name="Sms"
+          component={SmsScreen}
+          options={({ navigation }) => ({
+            title: 'Enviar SMS',
+            headerRight: () => (
+              <Button
+                onPress={() => navigation.navigate('Phone')}
+                title="Ligar"
+              />
+            ),
+          })}
+        />
+        <Stack.Screen
+          name="Phone"
+          component={PhoneScreen}
+          options={({ navigation }) => ({
+            title: 'Fazer Ligação',
+            headerRight: () => (
+              <Button
+                onPress={() => navigation.navigate('Sms')}
+                title="SMS"
+              />
+            ),
+          })}
+        />
+      </Stack.Navigator>
+    </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
