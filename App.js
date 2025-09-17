@@ -4,8 +4,8 @@ import { createStackNavigator } from '@react-navigation/stack';
 import { NavigationContainer } from '@react-navigation/native';
 
 // Importe os componentes de tela que você criou.
-import SmsScreen from './SmsScreen';
-import PhoneScreen from './PhoneScreen';
+import SmsScreen from './screens/SmsScreen';
+import PhoneScreen from './screens/PhoneScreen';
 
 const Stack = createStackNavigator();
 
